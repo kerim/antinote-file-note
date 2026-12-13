@@ -9,7 +9,8 @@ pb=/usr/libexec/PlistBuddy
 
 mkdir -p "$HOME/Applications"
 # Quit a running copy first (the app stays open between uses).
-pgrep -f "File Note.app" >/dev/null && osascript -e 'tell application id "io.github.kerim.filenote" to quit' || true
+# By path, not bundle id, so a copy built under an older id is caught too.
+pkill -f "File Note.app/Contents/MacOS/" || true
 rm -rf "$app"
 # -s: stay open, so after the first launch the menu comes up at once
 # (a fresh applet launch plus Foundation loading takes about a second).
