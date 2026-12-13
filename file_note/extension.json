@@ -1,0 +1,19 @@
+{
+  "name": "file_note",
+  "version": "1.0.0",
+  "author": "kerim",
+  "description": "Open the File Note filing menu for the current note.",
+  "license": "MIT",
+  "category": "Productivity",
+  "dataScope": "full",
+  "endpoints": [],
+  "requiredAPIKeys": [],
+  "commands": [
+    {
+      "name": "file",
+      "description": "Open the File Note menu with this note's text; File Note files it and sends the note to The Void.",
+      "type": "openURL"
+    }
+  ],
+  "official": false
+}

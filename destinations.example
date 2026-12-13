@@ -1,0 +1,7 @@
+# File Note destinations: copy to ~/.config/file_note/destinations and edit.
+# One menu item per line:  Label | type | target [| keychain service]
+# Menu order follows this file.
+
+Obsidian    | folder       | ~/Documents/Obsidian/MyVault/Inbox
+Journal     | shortcut     | Antinote to Journal
+Wiki inbox  | silverbullet | https://wiki.example.com/space | file_note_silverbullet
